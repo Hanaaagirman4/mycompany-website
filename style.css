@@ -1,0 +1,42 @@
+nav{
+	border-style: outset;
+	border-left: 50px;
+	border-right: 50px;
+	border-width:30px;
+
+	text-align: center;
+	border-color: powderblue;
+	background: pink;
+	border-radius: 50px;
+	padding: 7px;
+
+
+
+}
+
+body{
+	margin: 0px;
+	background-color: deeppink;
+	margin-left: 80px;
+	margin-right: 80px;
+
+}
+
+a{
+color: deeppink;
+	text-decoration: none;
+	margin-left: 50px;
+}
+
+img{
+
+width: 200px;
+height: 200px;
+border-style: solid;
+border-width: 10px;
+border-color: yellow;
+border-radius:50% ;
+margin-left: 150px;
+
+
+}
