@@ -1,0 +1,91 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #111;
+  color: #fff;
+}
+
+.header {
+  background: #4b0082; /* بنفسجي غامق */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+}
+
+.header .logo {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.header .accent {
+  color: #d11a2a; /* أحمر */
+}
+
+nav button {
+  background: #d11a2a;
+  border: none;
+  color: white;
+  padding: 8px 15px;
+  margin-left: 10px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+nav button:hover {
+  background: #800000;
+}
+
+.products-section {
+  padding: 30px;
+}
+
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.product-card {
+  background: #222;
+  padding: 15px;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.product-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+.product-card .price {
+  color: #d11a2a;
+  font-weight: bold;
+  margin: 8px 0;
+}
+
+.buy-btn {
+  background: #d11a2a;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 8px;
+  color: white;
+  cursor: pointer;
+}
+
+.buy-btn:hover {
+  background: #800000;
+}
+
+.hidden {
+  display: none;
+}
+
+footer {
+  background: #4b0082;
+  text-align: center;
+  padding: 15px;
+}
